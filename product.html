@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Те Гуань Инь — учебный интернет-магазин чая.">
+<title>Те Гуань Инь — Чайная лавка</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/custom.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-md navbar-dark bg-success sticky-top">
+<div class="container">
+<a class="navbar-brand" href="index.html">Чайная лавка</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li><li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li><li class="nav-item"><a class="nav-link active" href="product.html">Товар</a></li><li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li></ul></div>
+</div>
+</nav>
+<main class="container py-4 flex-grow-1">
+<div class="row g-4"><div class="col-lg-6"><h1>Те Гуань Инь <span class="badge text-bg-warning">Хит</span></h1><p>Улун со свежим цветочным ароматом.</p><p class="fs-3 fw-bold">690 ₽</p><button class="btn btn-success" type="button" data-bs-toggle="modal" data-bs-target="#info">Как заваривать</button> <a class="btn btn-outline-success" href="order.html">Заказать</a></div>
+<div class="col-lg-6"><div class="table-responsive"><table class="table table-striped"><caption>Характеристики</caption><tbody><tr><th scope="row">Тип</th><td>Улун</td></tr><tr><th scope="row">Регион</th><td>Аньси, Фуцзянь</td></tr><tr><th scope="row">Температура воды</th><td>90–95 °C</td></tr><tr><th scope="row">Первый пролив</th><td>20 секунд</td></tr></tbody></table></div></div></div>
+<div class="modal fade" id="info" tabindex="-1" aria-labelledby="info-title" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h2 class="modal-title fs-5" id="info-title">Как заваривать</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div><div class="modal-body">5 г на 100 мл воды 90–95 °C, первый пролив 20 секунд.</div></div></div></div>
+</main>
+<footer class="border-top py-3 text-center text-secondary">© 2026 Чайная лавка, учебный проект</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
