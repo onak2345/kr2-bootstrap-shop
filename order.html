@@ -1,19 +1,105 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Форма оформления учебной заявки на заказ листового чая."><title>Заявка на чай — Чайная лавка</title>
-<link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css"><link rel="stylesheet" href="css/custom.css"></head>
-<body class="d-flex flex-column min-vh-100"><header class="site-header sticky-top"><nav class="navbar navbar-expand-lg"><div class="container">
-<a class="navbar-brand d-flex align-items-center" href="index.html"><span class="brand-mark">Ч</span>Чайная лавка</a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center">
-<li class="nav-item"><a class="nav-link " href="index.html">Главная</a></li><li class="nav-item"><a class="nav-link " href="catalog.html">Каталог</a></li><li class="nav-item"><a class="nav-link " href="product.html">О чае</a></li><li class="nav-item"><a class="nav-link active" href="order.html">Заказать</a></li>
-<li class="nav-item ms-lg-2"><a class="btn btn-primary btn-sm px-3" href="order.html">Оставить заявку</a></li></ul></div></div></nav></header><main><section class="page-hero"><div class="container"><p class="section-label">Оформление</p><h1>Заявка на заказ</h1><p class="mb-0">Укажите сорт, желаемый вес и контакты. Мы подготовим ваш заказ.</p></div></section>
-<section class="section"><div class="container"><div class="row justify-content-center"><div class="col-lg-8"><div class="alert alert-info rounded-0">Учебная форма: данные не отправляются на сервер и не сохраняются.</div>
-<form id="orderForm" class="card border-0 rounded-0 p-4 p-md-5 needs-validation" novalidate><h2 class="h3 mb-4">Данные для заказа</h2>
-<div class="row g-3"><div class="col-md-6"><label class="form-label" for="customerName">Ваше имя</label><input class="form-control" id="customerName" name="name" required><div class="invalid-feedback">Укажите имя.</div></div><div class="col-md-6"><label class="form-label" for="customerEmail">Электронная почта</label><input class="form-control" type="email" id="customerEmail" name="email" required><div class="invalid-feedback">Укажите корректный e-mail.</div></div>
-<div class="col-md-7"><label class="form-label" for="teaChoice">Сорт чая</label><select class="form-select" id="teaChoice" name="tea" required><option value="">Выберите сорт</option><option>Те Гуань Инь</option><option>Шу пуэр</option><option>Бай Му Дань</option><option>Дянь Хун</option><option>Лун Цзин</option><option>Габа улун</option></select><div class="invalid-feedback">Выберите сорт.</div></div><div class="col-md-5"><label class="form-label" for="teaWeight">Вес</label><div class="input-group"><input class="form-control" type="number" id="teaWeight" name="weight" min="50" step="50" value="100" required><span class="input-group-text">г</span></div></div>
-<div class="col-12"><label class="form-label" for="customerComment">Комментарий к заказу</label><textarea class="form-control" id="customerComment" rows="4" placeholder="Например, пожелания по фасовке"></textarea></div>
-<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="consent" required><label class="form-check-label" for="consent">Согласен(на) с обработкой данных в рамках учебного проекта</label><div class="invalid-feedback">Необходимо подтвердить согласие.</div></div></div>
-<div class="col-12 d-flex flex-wrap gap-2 mt-4"><button class="btn btn-primary btn-lg" type="submit">Отправить заявку</button><button class="btn btn-outline-secondary btn-lg" type="reset">Очистить</button></div></div></form></div></div></div></section>
-<div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-0"><div class="modal-header"><h2 class="modal-title fs-5" id="successTitle">Заявка подготовлена</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div><div class="modal-body"><div class="alert alert-success mb-0">Спасибо! Демонстрационная форма прошла проверку. Данные не отправлялись на сервер.</div></div><div class="modal-footer"><button type="button" class="btn btn-primary" data-bs-dismiss="modal">Понятно</button></div></div></div></div></main><footer class="site-footer mt-auto"><div class="container"><div class="row gy-3 align-items-center"><div class="col-md-6"><strong>Чайная лавка</strong><p class="mb-0 small">Подбор китайского чая для неспешных пауз.</p></div><div class="col-md-6 text-md-end small">© 2026 Чайная лавка · Учебный проект</div></div></div></footer>
-<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script><script src="js/main.js"></script></body></html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма заявки на чай: выбор категории и сорта, контактные данные и комментарий.">
+  <meta name="theme-color" content="#294b3c">
+  <title>Оформление заявки — Чайная лавка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body id="top" class="d-flex flex-column min-vh-100">
+<a class="skip-link visually-hidden-focusable" href="#main">Перейти к основному содержимому</a>
+<header class="site-header sticky-top">
+  <div class="site-header__inner container">
+    <a class="site-header__brand" href="index.html" aria-label="Чайная лавка — главная">
+      <span class="site-header__brand-mark" aria-hidden="true">Ч</span>
+      <span class="site-header__brand-copy">Чайная лавка</span>
+    </a>
+    <nav class="site-nav navbar navbar-expand-lg" aria-label="Основная навигация">
+      <button class="navbar-toggler site-nav__toggle" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="site-nav__list navbar-nav">
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="index.html">Главная</a></li>
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="about.html">О нас</a></li>
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" class="site-main flex-grow-1">
+<nav class="breadcrumbs container" aria-label="Хлебные крошки"><ol class="breadcrumbs__list"><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li><li class="breadcrumbs__item" aria-current="page">Заявка</li></ol></nav><section class="page-hero"><div class="container"><p class="eyebrow">Заявка</p><h1 class="page-hero__title">Оставьте заявку <em>на чай.</em></h1><p class="page-hero__text">Выберите интересующий сорт и оставьте контакты. Менеджер свяжется с вами и уточнит детали заказа. Поля со звёздочкой обязательны.</p></div></section>
+<div class="container section"><form class="order-form order-form--page" data-demo-form>
+  <div class="row g-4">
+    <div class="col-md-6"><label class="form-label order-form__label" for="order-name">Ваше имя *</label><input class="form-control order-form__input" id="order-name" name="name" autocomplete="name" required minlength="2"></div>
+    <div class="col-md-6"><label class="form-label order-form__label" for="order-email">Электронная почта *</label><input class="form-control order-form__input" id="order-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="col-md-6"><label class="form-label order-form__label" for="order-phone">Телефон</label><input class="form-control order-form__input" id="order-phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9 +()\-]{7,}" title="Укажите не менее 7 символов: цифры, пробел, +, скобки или дефис"></div>
+    <div class="col-md-6"><label class="form-label order-form__label" for="order-date">Желаемая дата связи</label><input class="form-control order-form__input" id="order-date" name="date" type="date"></div>
+    <div class="col-md-6"><label class="form-label order-form__label" for="order-category">Категория чая *</label><select class="form-select order-form__select" id="order-category" name="category" required><option value="" selected disabled>Выберите категорию</option><option>Зелёный чай</option><option>Улуны</option><option>Пуэры</option><option>Белый чай</option><option>Нужна консультация</option></select></div>
+    <div class="col-md-6"><label class="form-label order-form__label" for="order-product">Интересующий сорт</label><select class="form-select order-form__select" id="order-product" name="product"><option>Те Гуань Инь</option><option>Шу пуэр «Земля»</option><option>Бай Му Дань</option><option>Сенча</option><option>Да Хун Пао</option><option>Жасминовый чай</option><option>Пока не определился(лась)</option></select></div>
+    <div class="col-12"><label class="form-label order-form__label" for="order-comment">Комментарий</label><textarea class="form-control order-form__textarea" id="order-comment" name="comment" rows="4" maxlength="500" placeholder="Например, желаемый вес или вопросы о чае"></textarea></div>
+    <div class="col-12"><div class="form-check order-form__check"><input class="form-check-input" id="order-agree" name="agree" type="checkbox" required><label class="form-check-label" for="order-agree">Я согласен(на) на обработку указанных данных *</label></div></div>
+    <div class="col-12"><div class="alert alert-success order-form__alert d-none" role="status" data-form-alert>Спасибо! Форма проверена. Данные не отправлены на сервер.</div><button class="button button--primary btn btn-primary" type="submit">Отправить заявку ↗</button></div>
+  </div>
+</form></div>
+<section class="section section--tinted"><div class="container"><p class="eyebrow">После отправки</p><h2 class="section__title section__title--small">Как проходит заказ</h2><ol class="notes-grid">
+<li class="notes-card"><span class="notes-card__eyebrow">01 / Заявка</span><h3 class="notes-card__title">Вы выбираете чай</h3><p class="notes-card__text">Укажите сорт или категорию, которая вам интересна, и оставьте контакты.</p></li>
+<li class="notes-card"><span class="notes-card__eyebrow">02 / Уточнение</span><h3 class="notes-card__title">Мы связываемся</h3><p class="notes-card__text">Обсуждаем вкус, количество, удобное время и отвечаем на вопросы.</p></li>
+<li class="notes-card"><span class="notes-card__eyebrow">03 / Получение</span><h3 class="notes-card__title">Вы получаете заказ</h3><p class="notes-card__text">Подтверждаем детали и согласуем способ получения выбранного чая.</p></li>
+</ol></div></section>
+</main>
+<div class="modal fade order-dialog" id="orderDialog" tabindex="-1" aria-labelledby="orderDialogTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content order-dialog__content">
+    <div class="modal-header order-dialog__header"><div><p class="eyebrow mb-1">Быстрая заявка</p><h2 class="modal-title order-dialog__title" id="orderDialogTitle">Заказать чай</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div>
+    <form class="order-form order-form--modal order-dialog__form" data-demo-form>
+      <div class="modal-body"><p class="order-form__note">Вы выбрали: <strong data-selected-product>не выбран</strong>. Оставьте контакты, и мы уточним детали.</p>
+        <input type="hidden" name="product" data-product-input>
+        <div class="mb-3"><label class="form-label order-form__label" for="modal-name">Имя *</label><input class="form-control order-form__input" id="modal-name" name="name" autocomplete="name" required minlength="2"></div>
+        <div class="mb-3"><label class="form-label order-form__label" for="modal-email">E-mail *</label><input class="form-control order-form__input" id="modal-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="mb-3"><label class="form-label order-form__label" for="modal-phone">Телефон</label><input class="form-control order-form__input" id="modal-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="form-check order-form__check"><input class="form-check-input" id="modal-agree" name="agree" type="checkbox" required><label class="form-check-label" for="modal-agree">Согласен(на) на обработку персональных данных *</label></div>
+        <div class="alert alert-success order-form__alert d-none" role="status" data-form-alert>Заявка подготовлена. Это демонстрационная форма — данные не отправлены.</div>
+      </div>
+      <div class="modal-footer order-dialog__footer"><button class="button button--primary btn btn-primary" type="submit">Отправить заявку</button><button class="button button--secondary btn btn-outline-secondary" type="button" data-bs-dismiss="modal">Отмена</button></div>
+    </form>
+  </div></div>
+</div>
+<footer class="site-footer" id="contacts">
+  <div class="site-footer__inner container">
+    <div class="site-footer__brand">
+      <a class="site-footer__signature" href="index.html"><span class="site-footer__signature-mark">Ч</span><span><strong>Чайная лавка</strong><small>Вкус, который объединяет</small></span></a>
+      <p class="site-footer__brand-note">Листовой чай для тёплых моментов каждый день.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Навигация в подвале">
+      <h2 class="footer-nav__title">Навигация</h2>
+      <ul class="footer-nav__list">
+        <li class="footer-nav__item"><a class="footer-nav__link" href="index.html">Главная</a></li>
+        <li class="footer-nav__item"><a class="footer-nav__link" href="catalog.html">Каталог</a></li>
+        <li class="footer-nav__item"><a class="footer-nav__link" href="about.html">О нас</a></li>
+        <li class="footer-nav__item"><a class="footer-nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__contacts">
+      <h2 class="footer-nav__title">Контактная информация</h2>
+      <ul class="footer-contact-list">
+        <li><span>Адрес</span><a class="footer-nav__link" href="https://yandex.ru/maps/?text=Москва%2C%20улица%20Чайная%2C%207" target="_blank" rel="noopener">г. Москва, ул. Чайная, 7</a></li>
+        <li><span>Телефон</span><a class="footer-nav__link" href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+        <li><span>Время работы</span><span>Пн–Вс: 10:00–21:00</span></li>
+        <li><span>Почта</span><a class="footer-nav__link" href="mailto:hello@chaynaya-lavka.ru">hello@chaynaya-lavka.ru</a></li>
+        <li><span>Социальные сети</span><span class="footer-socials"><a class="footer-nav__link" href="https://max.ru/" target="_blank" rel="noopener">MAX</a><a class="footer-nav__link" href="https://vk.com/" target="_blank" rel="noopener">ВКонтакте</a></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__bottom container"><p class="site-footer__copy">© 2026 Чайная лавка. Все права защищены.</p></div>
+</footer>
+<a class="back-to-top" href="#top" aria-label="Наверх">↑</a>
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

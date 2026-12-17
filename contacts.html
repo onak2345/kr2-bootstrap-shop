@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контакты чайной лавки: электронная почта, телефон, адрес, часы работы и форма обратной связи.">
+  <meta name="theme-color" content="#294b3c">
+  <title>Контакты — Чайная лавка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body id="top" class="d-flex flex-column min-vh-100">
+<a class="skip-link visually-hidden-focusable" href="#main">Перейти к основному содержимому</a>
+<header class="site-header sticky-top">
+  <div class="site-header__inner container">
+    <a class="site-header__brand" href="index.html" aria-label="Чайная лавка — главная">
+      <span class="site-header__brand-mark" aria-hidden="true">Ч</span>
+      <span class="site-header__brand-copy">Чайная лавка</span>
+    </a>
+    <nav class="site-nav navbar navbar-expand-lg" aria-label="Основная навигация">
+      <button class="navbar-toggler site-nav__toggle" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="site-nav__list navbar-nav">
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="index.html">Главная</a></li>
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="about.html">О нас</a></li>
+          <li class="site-nav__item nav-item"><a class="site-nav__link nav-link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" class="site-main flex-grow-1">
+<nav class="breadcrumbs container" aria-label="Хлебные крошки"><ol class="breadcrumbs__list"><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li><li class="breadcrumbs__item" aria-current="page">Контакты</li></ol></nav>
+<section class="page-hero"><div class="container"><p class="eyebrow">Контакты</p><h1 class="page-hero__title">Будем рады <em>вас видеть.</em></h1><p class="page-hero__text">Загляните в нашу чайную лавку или свяжитесь с нами удобным способом.</p></div></section>
+<section class="container section contacts-page" aria-labelledby="contacts-title">
+  <div class="contacts-page__intro"><p class="eyebrow">Чайная лавка</p><h2 class="section__title section__title--small" id="contacts-title">Как нас найти и связаться</h2></div>
+  <div class="contacts-page__columns">
+    <div class="contacts-page__details">
+      <ul class="contacts-list contacts-list--ordered">
+        <li class="contacts-list__item"><span class="contacts-list__label">Адрес</span><a class="contacts-list__value" href="https://yandex.ru/maps/?text=Москва%2C%20улица%20Чайная%2C%207" target="_blank" rel="noopener">г. Москва, ул. Чайная, 7</a></li>
+        <li class="contacts-list__item"><span class="contacts-list__label">Телефон</span><a class="contacts-list__value" href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+        <li class="contacts-list__item"><span class="contacts-list__label">Время работы</span><p class="contacts-list__value">Пн–Вс: 10:00–21:00</p></li>
+        <li class="contacts-list__item"><span class="contacts-list__label">Почта</span><a class="contacts-list__value" href="mailto:hello@chaynaya-lavka.ru">hello@chaynaya-lavka.ru</a></li>
+        <li class="contacts-list__item"><span class="contacts-list__label">Социальные сети</span><p class="contacts-list__value contacts-page__socials"><a href="https://vk.com/" target="_blank" rel="noopener">ВКонтакте</a><a href="https://max.ru/" target="_blank" rel="noopener">MAX</a></p></li>
+      </ul>
+      <p class="contacts-page__invite">По вопросам о сортах, заваривании и заказах — будем рады помочь.</p>
+    </div>
+    <div class="contacts-page__map-wrap"><h2 class="section__title section__title--small">Мы на карте</h2><p class="contacts-page__map-note">Карта интерактивная: её можно перемещать и масштабировать.</p><iframe class="contacts-page__map" title="Интерактивная карта расположения чайной лавки в Москве" src="https://yandex.ru/map-widget/v1/?ll=37.6250%2C55.7601&z=15&pt=37.6250%2C55.7601%2Cpm2rdm" loading="lazy" allowfullscreen></iframe></div>
+  </div>
+</section>
+<section class="section section--tinted"><div class="container contacts-form-section"><div><p class="eyebrow">Остались вопросы?</p><h2 class="section__title section__title--small">Напишите нам</h2><p class="page-hero__text">Оставьте сообщение — мы свяжемся с вами в рабочее время.</p></div>
+<form class="order-form order-form--single" data-demo-form>
+  <div class="mb-3"><label class="form-label order-form__label" for="feedback-name">Имя *</label><input class="form-control order-form__input" id="feedback-name" name="name" autocomplete="name" required minlength="2"></div>
+  <div class="mb-3"><label class="form-label order-form__label" for="feedback-email">E-mail *</label><input class="form-control order-form__input" id="feedback-email" name="email" type="email" autocomplete="email" required></div>
+  <div class="mb-3"><label class="form-label order-form__label" for="feedback-message">Сообщение *</label><textarea class="form-control order-form__textarea" id="feedback-message" name="message" rows="4" required maxlength="500"></textarea></div>
+  <div class="form-check order-form__check mb-3"><input class="form-check-input" id="feedback-agree" name="agree" type="checkbox" required><label class="form-check-label" for="feedback-agree">Согласен на обработку персональных данных *</label></div>
+  <div class="alert alert-success order-form__alert d-none" role="status" data-form-alert>Спасибо! Сообщение подготовлено.</div>
+  <button class="button button--primary btn btn-primary" type="submit">Отправить сообщение ↗</button>
+</form></div></section>
+</main>
+<div class="modal fade order-dialog" id="orderDialog" tabindex="-1" aria-labelledby="orderDialogTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content order-dialog__content">
+    <div class="modal-header order-dialog__header"><div><p class="eyebrow mb-1">Быстрая заявка</p><h2 class="modal-title order-dialog__title" id="orderDialogTitle">Заказать чай</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div>
+    <form class="order-form order-form--modal order-dialog__form" data-demo-form>
+      <div class="modal-body"><p class="order-form__note">Вы выбрали: <strong data-selected-product>не выбран</strong>. Оставьте контакты, и мы уточним детали.</p>
+        <input type="hidden" name="product" data-product-input>
+        <div class="mb-3"><label class="form-label order-form__label" for="modal-name">Имя *</label><input class="form-control order-form__input" id="modal-name" name="name" autocomplete="name" required minlength="2"></div>
+        <div class="mb-3"><label class="form-label order-form__label" for="modal-email">E-mail *</label><input class="form-control order-form__input" id="modal-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="mb-3"><label class="form-label order-form__label" for="modal-phone">Телефон</label><input class="form-control order-form__input" id="modal-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="form-check order-form__check"><input class="form-check-input" id="modal-agree" name="agree" type="checkbox" required><label class="form-check-label" for="modal-agree">Согласен(на) на обработку персональных данных *</label></div>
+        <div class="alert alert-success order-form__alert d-none" role="status" data-form-alert>Заявка подготовлена. Это демонстрационная форма — данные не отправлены.</div>
+      </div>
+      <div class="modal-footer order-dialog__footer"><button class="button button--primary btn btn-primary" type="submit">Отправить заявку</button><button class="button button--secondary btn btn-outline-secondary" type="button" data-bs-dismiss="modal">Отмена</button></div>
+    </form>
+  </div></div>
+</div>
+<footer class="site-footer" id="contacts">
+  <div class="site-footer__inner container">
+    <div class="site-footer__brand">
+      <a class="site-footer__signature" href="index.html"><span class="site-footer__signature-mark">Ч</span><span><strong>Чайная лавка</strong><small>Вкус, который объединяет</small></span></a>
+      <p class="site-footer__brand-note">Листовой чай для тёплых моментов каждый день.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Навигация в подвале">
+      <h2 class="footer-nav__title">Навигация</h2>
+      <ul class="footer-nav__list">
+        <li class="footer-nav__item"><a class="footer-nav__link" href="index.html">Главная</a></li>
+        <li class="footer-nav__item"><a class="footer-nav__link" href="catalog.html">Каталог</a></li>
+        <li class="footer-nav__item"><a class="footer-nav__link" href="about.html">О нас</a></li>
+        <li class="footer-nav__item"><a class="footer-nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="site-footer__contacts">
+      <h2 class="footer-nav__title">Контактная информация</h2>
+      <ul class="footer-contact-list">
+        <li><span>Адрес</span><a class="footer-nav__link" href="https://yandex.ru/maps/?text=Москва%2C%20улица%20Чайная%2C%207" target="_blank" rel="noopener">г. Москва, ул. Чайная, 7</a></li>
+        <li><span>Телефон</span><a class="footer-nav__link" href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+        <li><span>Время работы</span><span>Пн–Вс: 10:00–21:00</span></li>
+        <li><span>Почта</span><a class="footer-nav__link" href="mailto:hello@chaynaya-lavka.ru">hello@chaynaya-lavka.ru</a></li>
+        <li><span>Социальные сети</span><span class="footer-socials"><a class="footer-nav__link" href="https://max.ru/" target="_blank" rel="noopener">MAX</a><a class="footer-nav__link" href="https://vk.com/" target="_blank" rel="noopener">ВКонтакте</a></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__bottom container"><p class="site-footer__copy">© 2026 Чайная лавка. Все права защищены.</p></div>
+</footer>
+<a class="back-to-top" href="#top" aria-label="Наверх">↑</a>
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
